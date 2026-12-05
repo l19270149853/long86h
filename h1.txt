@@ -113,7 +113,6 @@
 6A76,http://183.11.239.36:808/hls/76/index.m3u8
 6A77,http://183.11.239.36:808/hls/77/index.m3u8
 6A78,http://183.11.239.36:808/hls/78/index.m3u8
-6A79,http://183.11.239.36:808/hls/79/index.m3u8
 6A80,http://183.11.239.36:808/hls/80/index.m3u8
 6A81,http://183.11.239.36:808/hls/81/index.m3u8
 6A82,http://183.11.239.36:808/hls/82/index.m3u8
@@ -477,7 +476,7 @@
 20A56,http://123.184.114.90:801/hls/56/index.m3u8
 20A57,http://123.184.114.90:801/hls/57/index.m3u8
 20A58,http://123.184.114.90:801/hls/58/index.m3u8
-20A59,http://123.184.114.90:801/hls/59/index.m3u8
+20A67,http://123.184.114.90:801/hls/67/index.m3u8
 22A1,http://tv.31986666.com:801/hls/1/index.m3u8
 22A2,http://tv.31986666.com:801/hls/2/index.m3u8
 22A3,http://tv.31986666.com:801/hls/3/index.m3u8
@@ -536,7 +535,7 @@
 22A56,http://tv.31986666.com:801/hls/56/index.m3u8
 22A57,http://tv.31986666.com:801/hls/57/index.m3u8
 22A58,http://tv.31986666.com:801/hls/58/index.m3u8
-22A59,http://tv.31986666.com:801/hls/59/index.m3u8
+22A67,http://tv.31986666.com:801/hls/67/index.m3u8
 23A1,http://36.110.54.118:866/hls/1/index.m3u8
 23A2,http://36.110.54.118:866/hls/2/index.m3u8
 23A3,http://36.110.54.118:866/hls/3/index.m3u8
