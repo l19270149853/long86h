@@ -30,7 +30,6 @@
 4A30,http://60.163.138.178:8092/hls/30/index.m3u8
 4A31,http://60.163.138.178:8092/hls/31/index.m3u8
 4A32,http://60.163.138.178:8092/hls/32/index.m3u8
-4A33,http://60.163.138.178:8092/hls/33/index.m3u8
 4A34,http://60.163.138.178:8092/hls/34/index.m3u8
 4A35,http://60.163.138.178:8092/hls/35/index.m3u8
 4A36,http://60.163.138.178:8092/hls/36/index.m3u8
@@ -45,12 +44,9 @@
 4A45,http://60.163.138.178:8092/hls/45/index.m3u8
 4A46,http://60.163.138.178:8092/hls/46/index.m3u8
 4A47,http://60.163.138.178:8092/hls/47/index.m3u8
-4A48,http://60.163.138.178:8092/hls/48/index.m3u8
 6A2,http://183.11.239.36:808/hls/2/index.m3u8
 6A4,http://183.11.239.36:808/hls/4/index.m3u8
-6A5,http://183.11.239.36:808/hls/5/index.m3u8
 6A6,http://183.11.239.36:808/hls/6/index.m3u8
-6A7,http://183.11.239.36:808/hls/7/index.m3u8
 6A8,http://183.11.239.36:808/hls/8/index.m3u8
 6A9,http://183.11.239.36:808/hls/9/index.m3u8
 6A10,http://183.11.239.36:808/hls/10/index.m3u8
@@ -72,7 +68,6 @@
 6A27,http://183.11.239.36:808/hls/27/index.m3u8
 6A28,http://183.11.239.36:808/hls/28/index.m3u8
 6A29,http://183.11.239.36:808/hls/29/index.m3u8
-6A30,http://183.11.239.36:808/hls/30/index.m3u8
 6A31,http://183.11.239.36:808/hls/31/index.m3u8
 6A32,http://183.11.239.36:808/hls/32/index.m3u8
 6A33,http://183.11.239.36:808/hls/33/index.m3u8
@@ -83,7 +78,6 @@
 6A38,http://183.11.239.36:808/hls/38/index.m3u8
 6A40,http://183.11.239.36:808/hls/40/index.m3u8
 6A41,http://183.11.239.36:808/hls/41/index.m3u8
-6A42,http://183.11.239.36:808/hls/42/index.m3u8
 6A43,http://183.11.239.36:808/hls/43/index.m3u8
 6A44,http://183.11.239.36:808/hls/44/index.m3u8
 6A45,http://183.11.239.36:808/hls/45/index.m3u8
@@ -100,15 +94,15 @@
 6A58,http://183.11.239.36:808/hls/58/index.m3u8
 6A59,http://183.11.239.36:808/hls/59/index.m3u8
 6A60,http://183.11.239.36:808/hls/60/index.m3u8
-6A64,http://183.11.239.36:808/hls/64/index.m3u8
 6A65,http://183.11.239.36:808/hls/65/index.m3u8
 6A66,http://183.11.239.36:808/hls/66/index.m3u8
 6A67,http://183.11.239.36:808/hls/67/index.m3u8
 6A68,http://183.11.239.36:808/hls/68/index.m3u8
+6A69,http://183.11.239.36:808/hls/69/index.m3u8
 6A71,http://183.11.239.36:808/hls/71/index.m3u8
 6A72,http://183.11.239.36:808/hls/72/index.m3u8
-6A73,http://183.11.239.36:808/hls/73/index.m3u8
 6A75,http://183.11.239.36:808/hls/75/index.m3u8
+6A76,http://183.11.239.36:808/hls/76/index.m3u8
 6A77,http://183.11.239.36:808/hls/77/index.m3u8
 6A78,http://183.11.239.36:808/hls/78/index.m3u8
 6A79,http://183.11.239.36:808/hls/79/index.m3u8
@@ -131,6 +125,7 @@
 6A102,http://183.11.239.36:808/hls/102/index.m3u8
 6A106,http://183.11.239.36:808/hls/106/index.m3u8
 6A114,http://183.11.239.36:808/hls/114/index.m3u8
+6A119,http://183.11.239.36:808/hls/119/index.m3u8
 6A122,http://183.11.239.36:808/hls/122/index.m3u8
 6A124,http://183.11.239.36:808/hls/124/index.m3u8
 6A132,http://183.11.239.36:808/hls/132/index.m3u8
@@ -145,7 +140,6 @@
 6A175,http://183.11.239.36:808/hls/175/index.m3u8
 8A1,http://218.63.242.244:808/hls/1/index.m3u8
 8A2,http://218.63.242.244:808/hls/2/index.m3u8
-8A3,http://218.63.242.244:808/hls/3/index.m3u8
 8A4,http://218.63.242.244:808/hls/4/index.m3u8
 8A5,http://218.63.242.244:808/hls/5/index.m3u8
 8A6,http://218.63.242.244:808/hls/6/index.m3u8
@@ -470,7 +464,6 @@
 20A54,http://123.184.114.90:801/hls/54/index.m3u8
 20A55,http://123.184.114.90:801/hls/55/index.m3u8
 20A56,http://123.184.114.90:801/hls/56/index.m3u8
-20A57,http://123.184.114.90:801/hls/57/index.m3u8
 20A58,http://123.184.114.90:801/hls/58/index.m3u8
 20A59,http://123.184.114.90:801/hls/59/index.m3u8
 22A1,http://tv.31986666.com:801/hls/1/index.m3u8
@@ -534,7 +527,6 @@
 23A1,http://36.110.54.118:866/hls/1/index.m3u8
 23A2,http://36.110.54.118:866/hls/2/index.m3u8
 23A3,http://36.110.54.118:866/hls/3/index.m3u8
-23A4,http://36.110.54.118:866/hls/4/index.m3u8
 23A5,http://36.110.54.118:866/hls/5/index.m3u8
 23A6,http://36.110.54.118:866/hls/6/index.m3u8
 23A7,http://36.110.54.118:866/hls/7/index.m3u8
@@ -568,6 +560,7 @@
 25A3,http://114.242.62.109:888/hls/3/index.m3u8
 25A4,http://114.242.62.109:888/hls/4/index.m3u8
 25A5,http://114.242.62.109:888/hls/5/index.m3u8
+25A6,http://114.242.62.109:888/hls/6/index.m3u8
 25A7,http://114.242.62.109:888/hls/7/index.m3u8
 25A8,http://114.242.62.109:888/hls/8/index.m3u8
 25A9,http://114.242.62.109:888/hls/9/index.m3u8
@@ -653,6 +646,7 @@
 27A1,http://106.120.203.179:2013/hls/1/index.m3u8
 27A2,http://106.120.203.179:2013/hls/2/index.m3u8
 27A3,http://106.120.203.179:2013/hls/3/index.m3u8
+27A4,http://106.120.203.179:2013/hls/4/index.m3u8
 27A5,http://106.120.203.179:2013/hls/5/index.m3u8
 27A6,http://106.120.203.179:2013/hls/6/index.m3u8
 27A7,http://106.120.203.179:2013/hls/7/index.m3u8
@@ -724,7 +718,6 @@
 27A73,http://106.120.203.179:2013/hls/73/index.m3u8
 27A74,http://106.120.203.179:2013/hls/74/index.m3u8
 27A75,http://106.120.203.179:2013/hls/75/index.m3u8
-27A76,http://106.120.203.179:2013/hls/76/index.m3u8
 27A77,http://106.120.203.179:2013/hls/77/index.m3u8
 27A78,http://106.120.203.179:2013/hls/78/index.m3u8
 27A79,http://106.120.203.179:2013/hls/79/index.m3u8
@@ -735,6 +728,7 @@
 27A84,http://106.120.203.179:2013/hls/84/index.m3u8
 27A85,http://106.120.203.179:2013/hls/85/index.m3u8
 27A86,http://106.120.203.179:2013/hls/86/index.m3u8
+27A87,http://106.120.203.179:2013/hls/87/index.m3u8
 27A88,http://106.120.203.179:2013/hls/88/index.m3u8
 27A89,http://106.120.203.179:2013/hls/89/index.m3u8
 27A90,http://106.120.203.179:2013/hls/90/index.m3u8
@@ -781,7 +775,6 @@
 28A31,http://183.243.90.98:40000/hls/31/index.m3u8
 28A32,http://183.243.90.98:40000/hls/32/index.m3u8
 28A33,http://183.243.90.98:40000/hls/33/index.m3u8
-28A34,http://183.243.90.98:40000/hls/34/index.m3u8
 28A35,http://183.243.90.98:40000/hls/35/index.m3u8
 28A36,http://183.243.90.98:40000/hls/36/index.m3u8
 28A37,http://183.243.90.98:40000/hls/37/index.m3u8
