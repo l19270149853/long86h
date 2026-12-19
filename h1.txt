@@ -436,7 +436,6 @@
 20A16,http://123.184.114.90:801/hls/16/index.m3u8
 20A17,http://123.184.114.90:801/hls/17/index.m3u8
 20A18,http://123.184.114.90:801/hls/18/index.m3u8
-20A19,http://123.184.114.90:801/hls/19/index.m3u8
 20A20,http://123.184.114.90:801/hls/20/index.m3u8
 20A21,http://123.184.114.90:801/hls/21/index.m3u8
 20A22,http://123.184.114.90:801/hls/22/index.m3u8
@@ -476,6 +475,11 @@
 20A57,http://123.184.114.90:801/hls/57/index.m3u8
 20A58,http://123.184.114.90:801/hls/58/index.m3u8
 20A59,http://123.184.114.90:801/hls/59/index.m3u8
+20A131,http://123.184.114.90:801/hls/131/index.m3u8
+20A135,http://123.184.114.90:801/hls/135/index.m3u8
+20A136,http://123.184.114.90:801/hls/136/index.m3u8
+20A140,http://123.184.114.90:801/hls/140/index.m3u8
+20A146,http://123.184.114.90:801/hls/146/index.m3u8
 22A1,http://tv.31986666.com:801/hls/1/index.m3u8
 22A2,http://tv.31986666.com:801/hls/2/index.m3u8
 22A3,http://tv.31986666.com:801/hls/3/index.m3u8
@@ -494,7 +498,6 @@
 22A16,http://tv.31986666.com:801/hls/16/index.m3u8
 22A17,http://tv.31986666.com:801/hls/17/index.m3u8
 22A18,http://tv.31986666.com:801/hls/18/index.m3u8
-22A19,http://tv.31986666.com:801/hls/19/index.m3u8
 22A20,http://tv.31986666.com:801/hls/20/index.m3u8
 22A21,http://tv.31986666.com:801/hls/21/index.m3u8
 22A22,http://tv.31986666.com:801/hls/22/index.m3u8
@@ -534,6 +537,11 @@
 22A57,http://tv.31986666.com:801/hls/57/index.m3u8
 22A58,http://tv.31986666.com:801/hls/58/index.m3u8
 22A59,http://tv.31986666.com:801/hls/59/index.m3u8
+22A131,http://tv.31986666.com:801/hls/131/index.m3u8
+22A135,http://tv.31986666.com:801/hls/135/index.m3u8
+22A136,http://tv.31986666.com:801/hls/136/index.m3u8
+22A140,http://tv.31986666.com:801/hls/140/index.m3u8
+22A146,http://tv.31986666.com:801/hls/146/index.m3u8
 23A1,http://36.110.54.118:866/hls/1/index.m3u8
 23A2,http://36.110.54.118:866/hls/2/index.m3u8
 23A3,http://36.110.54.118:866/hls/3/index.m3u8
