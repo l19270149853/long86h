@@ -86,7 +86,6 @@
 6A42,http://183.11.239.36:808/hls/42/index.m3u8
 6A43,http://183.11.239.36:808/hls/43/index.m3u8
 6A44,http://183.11.239.36:808/hls/44/index.m3u8
-6A45,http://183.11.239.36:808/hls/45/index.m3u8
 6A46,http://183.11.239.36:808/hls/46/index.m3u8
 6A47,http://183.11.239.36:808/hls/47/index.m3u8
 6A48,http://183.11.239.36:808/hls/48/index.m3u8
@@ -95,7 +94,6 @@
 6A51,http://183.11.239.36:808/hls/51/index.m3u8
 6A52,http://183.11.239.36:808/hls/52/index.m3u8
 6A53,http://183.11.239.36:808/hls/53/index.m3u8
-6A54,http://183.11.239.36:808/hls/54/index.m3u8
 6A56,http://183.11.239.36:808/hls/56/index.m3u8
 6A58,http://183.11.239.36:808/hls/58/index.m3u8
 6A59,http://183.11.239.36:808/hls/59/index.m3u8
@@ -110,7 +108,6 @@
 6A72,http://183.11.239.36:808/hls/72/index.m3u8
 6A73,http://183.11.239.36:808/hls/73/index.m3u8
 6A75,http://183.11.239.36:808/hls/75/index.m3u8
-6A76,http://183.11.239.36:808/hls/76/index.m3u8
 6A77,http://183.11.239.36:808/hls/77/index.m3u8
 6A78,http://183.11.239.36:808/hls/78/index.m3u8
 6A79,http://183.11.239.36:808/hls/79/index.m3u8
